@@ -1,0 +1,46 @@
+{
+  "dataset": "Breast Cancer Wisconsin (Diagnostic), sklearn load_breast_cancer, 569 rows",
+  "features": 32,
+  "split": {
+    "train": 341,
+    "val": 114,
+    "test": 114
+  },
+  "model": "PyTorch MLP 32->64->32->2, ReLU, dropout 0.2, Adam lr=1e-3, early stopping (patience 10) on val loss",
+  "epochs_run": 42,
+  "best_val_loss": 0.0338,
+  "pytorch_mlp_test": {
+    "accuracy": 0.9824561403508771,
+    "precision": 0.9859154929577465,
+    "recall": 0.9859154929577465,
+    "f1": 0.9859154929577465,
+    "confusion_matrix": [
+      [
+        42,
+        1
+      ],
+      [
+        1,
+        70
+      ]
+    ],
+    "n": 114
+  },
+  "sklearn_logreg_baseline_test": {
+    "accuracy": 0.9912280701754386,
+    "precision": 0.9861111111111112,
+    "recall": 1.0,
+    "f1": 0.993006993006993,
+    "confusion_matrix": [
+      [
+        42,
+        1
+      ],
+      [
+        0,
+        71
+      ]
+    ],
+    "n": 114
+  }
+}
